@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Representação esquemática da tela Estatísticas</title>
+  <desc id="desc">Tela ilustrativa de indicadores, tendência mensal e relatório por período.</desc>
+  <rect width="1200" height="720" fill="#f3f5f9"/>
+  <rect width="1200" height="92" fill="#fff"/>
+  <rect x="28" y="24" width="82" height="44" rx="4" fill="#062b6f"/>
+  <text x="69" y="54" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">FFLCH</text>
+  <text x="130" y="39" fill="#56627a" font-family="Arial,sans-serif" font-size="13">Faculdade de Filosofia, Letras e Ciências Humanas</text>
+  <text x="130" y="67" fill="#062b6f" font-family="Arial,sans-serif" font-size="25" font-weight="700">Achados e Perdidos</text>
+  <rect y="92" width="1200" height="56" fill="#0b347a"/>
+  <text x="34" y="127" fill="#dbe5f6" font-family="Arial,sans-serif" font-size="15">DASHBOARD</text>
+  <text x="205" y="127" fill="#dbe5f6" font-family="Arial,sans-serif" font-size="15">ITENS</text>
+  <text x="295" y="127" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">ESTATÍSTICAS</text>
+  <text x="34" y="198" fill="#202b40" font-family="Arial,sans-serif" font-size="26" font-weight="700">Estatísticas</text>
+  <text x="34" y="224" fill="#64718a" font-family="Arial,sans-serif" font-size="15">Indicadores e tendências dos últimos 12 meses</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="34" y="250" width="210" height="88" rx="10" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="264" y="250" width="210" height="88" rx="10" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="494" y="250" width="210" height="88" rx="10" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="724" y="250" width="210" height="88" rx="10" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="954" y="250" width="212" height="88" rx="10" fill="#fff" stroke="#e1e6ef"/>
+    <text x="52" y="278" fill="#6d788c" font-size="12">TOTAL ACHADOS</text>
+    <text x="52" y="319" fill="#1e2d49" font-size="29" font-weight="700">128</text>
+    <text x="282" y="278" fill="#6d788c" font-size="12">ENTREGUES</text>
+    <text x="282" y="319" fill="#1e2d49" font-size="29" font-weight="700">96</text>
+    <text x="512" y="278" fill="#6d788c" font-size="12">PENDENTES</text>
+    <text x="512" y="319" fill="#1e2d49" font-size="29" font-weight="700">32</text>
+    <text x="742" y="278" fill="#6d788c" font-size="12">EFICIÊNCIA</text>
+    <text x="742" y="319" fill="#1e2d49" font-size="29" font-weight="700">75%</text>
+    <text x="972" y="278" fill="#6d788c" font-size="12">MÉDIA MENSAL</text>
+    <text x="972" y="319" fill="#1e2d49" font-size="29" font-weight="700">11</text>
+  </g>
+  <rect x="34" y="360" width="1132" height="195" rx="10" fill="#fff" stroke="#e1e6ef"/>
+  <text x="56" y="394" fill="#202b40" font-family="Arial,sans-serif" font-size="17" font-weight="700">Tendência mensal</text>
+  <path d="M90 515H1110M90 475H1110M90 435H1110" stroke="#e7ebf2"/>
+  <polyline points="125,500 285,480 445,490 605,450 765,462 925,420 1085,435" fill="none" stroke="#0b3a8a" stroke-width="4"/>
+  <g fill="#0b3a8a"><circle cx="125" cy="500" r="5"/><circle cx="285" cy="480" r="5"/><circle cx="445" cy="490" r="5"/><circle cx="605" cy="450" r="5"/><circle cx="765" cy="462" r="5"/><circle cx="925" cy="420" r="5"/><circle cx="1085" cy="435" r="5"/></g>
+  <rect x="34" y="575" width="1132" height="82" rx="10" fill="#fff" stroke="#e1e6ef"/>
+  <text x="56" y="607" fill="#202b40" font-family="Arial,sans-serif" font-size="16" font-weight="700">Relatório por período</text>
+  <text x="56" y="635" fill="#69758a" font-family="Arial,sans-serif" font-size="13">Período</text>
+  <text x="290" y="635" fill="#69758a" font-family="Arial,sans-serif" font-size="13">Achados</text>
+  <text x="500" y="635" fill="#69758a" font-family="Arial,sans-serif" font-size="13">Entregues</text>
+  <text x="740" y="635" fill="#69758a" font-family="Arial,sans-serif" font-size="13">Pendentes</text>
+  <text x="1010" y="635" fill="#69758a" font-family="Arial,sans-serif" font-size="13">Eficiência</text>
+  <text x="1168" y="695" fill="#68758b" font-family="Arial,sans-serif" font-size="12" text-anchor="end">ILUSTRAÇÃO — DADOS FICTÍCIOS</text>
+</svg>

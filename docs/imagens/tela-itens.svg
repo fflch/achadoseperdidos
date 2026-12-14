@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Representação esquemática da lista de itens</title>
+  <desc id="desc">Tela ilustrativa com pesquisa, filtros e cartões de itens encontrados.</desc>
+  <rect width="1200" height="720" fill="#f3f5f9"/>
+  <rect width="1200" height="92" fill="#fff"/>
+  <rect x="28" y="24" width="82" height="44" rx="4" fill="#062b6f"/>
+  <text x="69" y="54" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">FFLCH</text>
+  <text x="130" y="39" fill="#56627a" font-family="Arial,sans-serif" font-size="13">Faculdade de Filosofia, Letras e Ciências Humanas</text>
+  <text x="130" y="67" fill="#062b6f" font-family="Arial,sans-serif" font-size="25" font-weight="700">Achados e Perdidos</text>
+  <rect y="92" width="1200" height="56" fill="#0b347a"/>
+  <text x="34" y="127" fill="#dbe5f6" font-family="Arial,sans-serif" font-size="15">DASHBOARD</text>
+  <text x="205" y="127" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">ITENS</text>
+  <text x="295" y="127" fill="#dbe5f6" font-family="Arial,sans-serif" font-size="15">ESTATÍSTICAS</text>
+  <text x="34" y="198" fill="#202b40" font-family="Arial,sans-serif" font-size="26" font-weight="700">Itens Achados e Perdidos</text>
+  <rect x="34" y="220" width="860" height="50" rx="8" fill="#fff" stroke="#d7deea"/>
+  <text x="58" y="251" fill="#7a8698" font-family="Arial,sans-serif" font-size="15">⌕  Buscar por nome ou descrição...</text>
+  <rect x="910" y="220" width="130" height="50" rx="8" fill="#0b3a8a"/>
+  <text x="975" y="251" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">BUSCAR</text>
+  <rect x="34" y="292" width="92" height="36" rx="18" fill="#0b3a8a"/>
+  <text x="80" y="315" fill="#fff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">Todos</text>
+  <rect x="136" y="292" width="132" height="36" rx="18" fill="#fff" stroke="#d7deea"/>
+  <text x="202" y="315" fill="#526079" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">Disponíveis</text>
+  <rect x="278" y="292" width="112" height="36" rx="18" fill="#fff" stroke="#d7deea"/>
+  <text x="334" y="315" fill="#526079" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">Entregues</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="34" y="350" width="350" height="280" rx="10" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="425" y="350" width="350" height="280" rx="10" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="816" y="350" width="350" height="280" rx="10" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="54" y="370" width="310" height="106" rx="7" fill="#e9edf4"/>
+    <rect x="445" y="370" width="310" height="106" rx="7" fill="#e9edf4"/>
+    <rect x="836" y="370" width="310" height="106" rx="7" fill="#e9edf4"/>
+    <text x="209" y="432" fill="#8793a7" font-size="14" text-anchor="middle">FOTO DO ITEM</text>
+    <text x="600" y="432" fill="#8793a7" font-size="14" text-anchor="middle">FOTO DO ITEM</text>
+    <text x="991" y="432" fill="#8793a7" font-size="14" text-anchor="middle">FOTO DO ITEM</text>
+    <rect x="54" y="492" width="94" height="24" rx="12" fill="#e2f4eb"/>
+    <rect x="445" y="492" width="94" height="24" rx="12" fill="#e2f4eb"/>
+    <rect x="836" y="492" width="94" height="24" rx="12" fill="#e2f4eb"/>
+    <text x="101" y="509" fill="#146c43" font-size="11" text-anchor="middle">DISPONÍVEL</text>
+    <text x="492" y="509" fill="#146c43" font-size="11" text-anchor="middle">DISPONÍVEL</text>
+    <text x="883" y="509" fill="#146c43" font-size="11" text-anchor="middle">DISPONÍVEL</text>
+    <text x="54" y="548" fill="#202b40" font-size="18" font-weight="700">Chaves com chaveiro azul</text>
+    <text x="445" y="548" fill="#202b40" font-size="18" font-weight="700">Caderno universitário</text>
+    <text x="836" y="548" fill="#202b40" font-size="18" font-weight="700">Garrafa térmica preta</text>
+    <text x="54" y="575" fill="#6d788c" font-size="13">Encontrado em 10/06/2026</text>
+    <text x="445" y="575" fill="#6d788c" font-size="13">Encontrado em 11/06/2026</text>
+    <text x="836" y="575" fill="#6d788c" font-size="13">Encontrado em 12/06/2026</text>
+  </g>
+  <text x="1168" y="695" fill="#68758b" font-family="Arial,sans-serif" font-size="12" text-anchor="end">ILUSTRAÇÃO — NOMES E DATAS FICTÍCIOS</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Infográfico do fluxo Achados e Perdidos</title>
+  <desc id="desc">Fluxo de cadastro, consulta, entrega e comprovante, com indicadores e publicação por tag.</desc>
+  <rect width="1400" height="900" fill="#f4f6fa"/>
+  <rect width="1400" height="190" fill="#062b6f"/>
+  <rect x="70" y="48" width="112" height="64" rx="5" fill="#fff"/>
+  <text x="126" y="88" fill="#062b6f" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">FFLCH</text>
+  <text x="220" y="77" fill="#fff" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">SISTEMA INSTITUCIONAL</text>
+  <text x="220" y="132" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700">Do achado à devolução</text>
+  <text x="1330" y="80" fill="#d7e3f7" font-family="Arial,sans-serif" font-size="15" text-anchor="end">ACHADOS E PERDIDOS · FFLCH/USP</text>
+  <text x="70" y="246" fill="#1d2b45" font-family="Arial,sans-serif" font-size="22" font-weight="700">FLUXO DE ATENDIMENTO</text>
+  <path d="M300 390H1100" fill="none" stroke="#b8c5da" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="Arial,sans-serif">
+    <g>
+      <circle cx="190" cy="390" r="74" fill="#0b3a8a"/>
+      <text x="190" y="378" fill="#fff" font-size="35" font-weight="700" text-anchor="middle">1</text>
+      <path d="M159 408h62m-52-18h42m-42 34h30" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+      <text x="190" y="505" fill="#1d2b45" font-size="20" font-weight="700" text-anchor="middle">Registrar achado</text>
+      <text x="190" y="535" fill="#59677f" font-size="15" text-anchor="middle">Nome, descrição, data</text>
+      <text x="190" y="559" fill="#59677f" font-size="15" text-anchor="middle">e foto opcional</text>
+    </g>
+    <g>
+      <circle cx="530" cy="390" r="74" fill="#0b6d54"/>
+      <text x="530" y="378" fill="#fff" font-size="35" font-weight="700" text-anchor="middle">2</text>
+      <circle cx="530" cy="407" r="17" fill="none" stroke="#fff" stroke-width="4"/>
+      <path d="m543 420 17 17" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <text x="530" y="505" fill="#1d2b45" font-size="20" font-weight="700" text-anchor="middle">Consultar e acompanhar</text>
+      <text x="530" y="535" fill="#59677f" font-size="15" text-anchor="middle">Buscar e filtrar por status</text>
+      <text x="530" y="559" fill="#59677f" font-size="15" text-anchor="middle">Disponível ou entregue</text>
+    </g>
+    <g>
+      <circle cx="870" cy="390" r="74" fill="#8a5a00"/>
+      <text x="870" y="378" fill="#fff" font-size="35" font-weight="700" text-anchor="middle">3</text>
+      <path d="M840 413h60v-37h-60zm10-47h40m-20 0v10m-15 18h30" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+      <text x="870" y="505" fill="#1d2b45" font-size="20" font-weight="700" text-anchor="middle">Registrar entrega</text>
+      <text x="870" y="535" fill="#59677f" font-size="15" text-anchor="middle">Conferir item e receptor</text>
+      <text x="870" y="559" fill="#59677f" font-size="15" text-anchor="middle">Confirmar nome e documento</text>
+    </g>
+    <g>
+      <circle cx="1210" cy="390" r="74" fill="#aa3b36"/>
+      <text x="1210" y="378" fill="#fff" font-size="35" font-weight="700" text-anchor="middle">4</text>
+      <path d="M1183 397h54v32h-54zm8-20h38v20m-32 40h26m-26 9h26" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+      <text x="1210" y="505" fill="#1d2b45" font-size="20" font-weight="700" text-anchor="middle">Emitir comprovante</text>
+      <text x="1210" y="535" fill="#59677f" font-size="15" text-anchor="middle">Imprimir, conferir</text>
+      <text x="1210" y="559" fill="#59677f" font-size="15" text-anchor="middle">e colher assinatura</text>
+    </g>
+  </g>
+  <rect x="70" y="625" width="600" height="135" rx="16" fill="#fff" stroke="#dfe5ef"/>
+  <text x="100" y="668" fill="#0b3a8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">ACOMPANHAMENTO</text>
+  <text x="100" y="705" fill="#24324b" font-family="Arial,sans-serif" font-size="16">Dashboard · Estatísticas · Exportação CSV</text>
+  <text x="100" y="733" fill="#59677f" font-family="Arial,sans-serif" font-size="14">Use indicadores para acompanhar o conjunto, não para substituir a consulta do item.</text>
+  <rect x="700" y="625" width="630" height="135" rx="16" fill="#fff" stroke="#dfe5ef"/>
+  <text x="730" y="668" fill="#0b3a8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">PUBLICAÇÃO DA VERSÃO</text>
+  <text x="730" y="705" fill="#24324b" font-family="Arial,sans-serif" font-size="16">Revisão → testes/build → commit aprovado → tag</text>
+  <text x="730" y="733" fill="#59677f" font-family="Arial,sans-serif" font-size="14">A tag aciona o fluxo automatizado configurado no repositório de produção.</text>
+  <text x="70" y="830" fill="#59677f" font-family="Arial,sans-serif" font-size="14">Proteja documentos e imagens. Não inclua arquivos .env nem dados de storage em commits ou imagens.</text>
+  <text x="1330" y="830" fill="#59677f" font-family="Arial,sans-serif" font-size="13" text-anchor="end">FFLCH · USP</text>
+</svg>

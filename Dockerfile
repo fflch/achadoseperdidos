@@ -7,7 +7,7 @@ USER www-data
 
 COPY --chown=www-data . .
 
-RUN composer install \
+RUN APP_ENV=local composer install \
     --no-dev \
     --optimize-autoloader \
     --no-interaction

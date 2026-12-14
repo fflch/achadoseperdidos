@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Representação esquemática do Dashboard</title>
+  <desc id="desc">Tela ilustrativa do sistema Achados e Perdidos com cartões de resumo e gráfico mensal.</desc>
+  <rect width="1200" height="720" fill="#f3f5f9"/>
+  <rect width="1200" height="92" fill="#fff"/>
+  <rect x="28" y="24" width="82" height="44" rx="4" fill="#062b6f"/>
+  <text x="69" y="54" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">FFLCH</text>
+  <text x="130" y="39" fill="#56627a" font-family="Arial,sans-serif" font-size="13">Faculdade de Filosofia, Letras e Ciências Humanas</text>
+  <text x="130" y="67" fill="#062b6f" font-family="Arial,sans-serif" font-size="25" font-weight="700">Achados e Perdidos</text>
+  <rect y="92" width="1200" height="56" fill="#0b347a"/>
+  <text x="34" y="127" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">DASHBOARD</text>
+  <text x="205" y="127" fill="#dbe5f6" font-family="Arial,sans-serif" font-size="15">ITENS</text>
+  <text x="295" y="127" fill="#dbe5f6" font-family="Arial,sans-serif" font-size="15">ESTATÍSTICAS</text>
+  <text x="1140" y="127" fill="#fff" font-family="Arial,sans-serif" font-size="14" text-anchor="end">EXCEL</text>
+  <text x="34" y="197" fill="#202b40" font-family="Arial,sans-serif" font-size="26" font-weight="700">Dashboard</text>
+  <text x="34" y="224" fill="#64718a" font-family="Arial,sans-serif" font-size="15">Visão geral dos itens achados e entregues</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="34" y="254" width="270" height="132" rx="12" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="324" y="254" width="270" height="132" rx="12" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="614" y="254" width="270" height="132" rx="12" fill="#fff" stroke="#e1e6ef"/>
+    <rect x="904" y="254" width="262" height="132" rx="12" fill="#fff" stroke="#e1e6ef"/>
+    <text x="58" y="296" fill="#69758a" font-size="14">TOTAL DE ITENS</text>
+    <text x="58" y="344" fill="#1e2d49" font-size="38" font-weight="700">128</text>
+    <text x="348" y="296" fill="#69758a" font-size="14">DISPONÍVEIS</text>
+    <text x="348" y="344" fill="#0b6d54" font-size="38" font-weight="700">92</text>
+    <text x="638" y="296" fill="#69758a" font-size="14">ENTREGUES</text>
+    <text x="638" y="344" fill="#0b3a8a" font-size="38" font-weight="700">36</text>
+    <text x="928" y="296" fill="#69758a" font-size="14">ENCONTRADOS HOJE</text>
+    <text x="928" y="344" fill="#8a5a00" font-size="38" font-weight="700">4</text>
+  </g>
+  <rect x="34" y="410" width="1132" height="250" rx="12" fill="#fff" stroke="#e1e6ef"/>
+  <text x="60" y="449" fill="#202b40" font-family="Arial,sans-serif" font-size="18" font-weight="700">Itens por mês — últimos 6 meses</text>
+  <g stroke="#e7ebf2" stroke-width="1">
+    <path d="M92 590H1128M92 550H1128M92 510H1128M92 470H1128"/>
+    <path d="M92 470V590"/>
+  </g>
+  <g fill="#0b3a8a">
+    <rect x="150" y="535" width="60" height="55" rx="4"/>
+    <rect x="305" y="510" width="60" height="80" rx="4"/>
+    <rect x="460" y="525" width="60" height="65" rx="4"/>
+    <rect x="615" y="490" width="60" height="100" rx="4"/>
+    <rect x="770" y="505" width="60" height="85" rx="4"/>
+    <rect x="925" y="475" width="60" height="115" rx="4"/>
+  </g>
+  <g fill="#68758b" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="180" y="615">JAN</text><text x="335" y="615">FEV</text>
+    <text x="490" y="615">MAR</text><text x="645" y="615">ABR</text>
+    <text x="800" y="615">MAI</text><text x="955" y="615">JUN</text>
+  </g>
+  <text x="1168" y="695" fill="#68758b" font-family="Arial,sans-serif" font-size="12" text-anchor="end">ILUSTRAÇÃO — DADOS FICTÍCIOS</text>
+</svg>
