@@ -41,4 +41,4 @@ return new class extends Migration
             $table->string('password')->change();
         });
     }
-}
+};
